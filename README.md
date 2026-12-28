@@ -1,6 +1,6 @@
 # Times table invaders
 
-A Space Invaders style game for practising multiplication, made for a nine-year-old. Learning comes first; the aliens make it fun.
+A Space Invaders style game for practising multiplication. Learning comes first; the aliens make it fun.
 
 It is one HTML file with no build step and nothing to install.
 
